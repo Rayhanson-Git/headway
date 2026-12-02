@@ -1,7 +1,7 @@
 import { expect, test } from 'claude-code/testing'
 
 const BAND = {
-  plugin: 'headway',
+  plugin: 'waymark',
   component: 'AbovePrompt',
   props: {
     hasSurvey: false,
@@ -45,11 +45,11 @@ test('the band shows only the progress, and expands to the whole plan, on termin
     expect(await ui.find({ type: 'Text', text: /set up repo/ })).toBeUndefined()
 
     expect((await ui.find({ type: 'Button' }))?.props.label).toBe('▲')
-    await ui.press({ key: 'headway-expand' })
+    await ui.press({ key: 'waymark-expand' })
     expect((await ui.find({ type: 'Button' }))?.props.label).toBe('▼')
     expect((await ui.find({ type: 'Text', text: /set up repo/ }))?.text).toBe('  ✓ set up repo')
     expect((await ui.find({ type: 'Text', text: /○/ }))?.text).toBe('    ○ add login form')
-    await ui.press({ key: 'headway-expand' }) // collapse again for the next surface
+    await ui.press({ key: 'waymark-expand' }) // collapse again for the next surface
     await ui.unmount()
   }
 })

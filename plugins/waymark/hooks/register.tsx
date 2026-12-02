@@ -1,7 +1,7 @@
 import { atom, read, update } from 'claude-code'
 import type { EngineInterface, Register } from 'claude-code'
 
-import type { HeadwayShown } from '../types'
+import type { WaymarkShown } from '../types'
 import {
   BAR_CELLS,
   BAR_CHIP,
@@ -20,18 +20,18 @@ import {
 } from './progress'
 import type { Snapshot } from './progress'
 
-const current = atom({ plugin: 'headway', key: 'current' } as const, null)
-const isExpanded = atom({ plugin: 'headway', key: 'isExpanded' } as const, false)
+const current = atom({ plugin: 'waymark', key: 'current' } as const, null)
+const isExpanded = atom({ plugin: 'waymark', key: 'isExpanded' } as const, false)
 // Past the end means "the bottom": clampTop turns it into the last rows, what's left, next to the Progress line.
 const PLAN_BOTTOM = Number.MAX_SAFE_INTEGER
-const planTop = atom({ plugin: 'headway', key: 'planTop' } as const, PLAN_BOTTOM)
+const planTop = atom({ plugin: 'waymark', key: 'planTop' } as const, PLAN_BOTTOM)
 // Plan rows that fit above the Progress line at the last draw; the scroll hook clamps with it.
 let visibleRows = 1
 
 const CHECKLISTS = ['PLAN.md', 'ROADMAP.md', 'TODO.md', 'docs/PLAN.md']
 
 /** Reads the project folder into a Snapshot. Every read resolves links and stays inside the folder. */
-const look = async ($: EngineInterface, planFile: string): Promise<HeadwayShown | null> => {
+const look = async ($: EngineInterface, planFile: string): Promise<WaymarkShown | null> => {
   const root = await $.session.root()
   const realRoot = (await $.fs.stat(root, { resolve: true })).realPath ?? root
   const sep = realRoot.includes('\\') ? '\\' : '/'
@@ -109,7 +109,7 @@ export const register: Register = (on, options) => {
     const shown = await read($, current)
     if (shown === null) return composed
     return {
-      sections: [...composed.sections, { id: 'headway:plan', text: planNote(shown.source, shown.isTickets), scope: 'session' as const }],
+      sections: [...composed.sections, { id: 'waymark:plan', text: planNote(shown.source, shown.isTickets), scope: 'session' as const }],
     }
   })
 
@@ -127,7 +127,7 @@ export const register: Register = (on, options) => {
     const filled = filledCells(shown.done, shown.total)
     const toggle = (
       <Button
-        key="headway-expand"
+        key="waymark-expand"
         label={isOpen ? '▼' : '▲'}
         plain
         onPress={async () => {

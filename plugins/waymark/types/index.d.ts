@@ -1,5 +1,5 @@
 /** What the band draws: the counted progress and every item of the plan. */
-export type HeadwayShown = {
+export type WaymarkShown = {
   source: string
   done: number
   total: number
@@ -10,6 +10,6 @@ export type HeadwayShown = {
 
 declare module 'claude-code' {
   interface PluginState {
-    headway: { current: HeadwayShown | null; isExpanded: boolean; planTop: number }
+    waymark: { current: WaymarkShown | null; isExpanded: boolean; planTop: number }
   }
 }

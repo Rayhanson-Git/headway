@@ -1,13 +1,13 @@
 {
-  "name": "headway",
+  "name": "waymark",
   "owner": { "name": "Rayhanson-Git", "url": "https://github.com/Rayhanson-Git" },
-  "metadata": { "description": "headway: a Claude Code mod that shows project progress above the prompt." },
+  "metadata": { "description": "waymark: a Claude Code mod that shows project progress above the prompt." },
   "plugins": [
     {
-      "name": "headway",
-      "source": "./plugins/headway",
+      "name": "waymark",
+      "source": "./plugins/waymark",
       "description": "Mod: band above the prompt with the project's progress from local tickets or a PLAN.md checklist.",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "category": "mod"
     }
   ]

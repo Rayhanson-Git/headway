@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="headway banner: the switchback mark and name beside a Claude Code prompt with the Progress band folded, then opened to the whole plan">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="waymark banner: the switchback mark and name beside a Claude Code prompt with the Progress band folded, then opened to the whole plan">
   <defs>
     <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1A1630"/>
@@ -29,7 +29,7 @@
     <path d="M6 132 L42 104 L26 84 L74 60 L58 44 L112 26" fill="none" stroke="#EDEAF5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M58 44 L112 26" fill="none" stroke="#C8F25A" stroke-width="11" stroke-linecap="round"/>
     <circle cx="112" cy="26" r="12" fill="#C8F25A" filter="url(#glow)"/>
-    <text x="0" y="214" font-family="ui-sans-serif, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="58" font-weight="700" fill="#EDEAF5">headway</text>
+    <text x="0" y="214" font-family="ui-sans-serif, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="58" font-weight="700" fill="#EDEAF5">waymark</text>
     <text x="2" y="252" font-family="ui-sans-serif, -apple-system, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="21" fill="#9C95B8">Your project's progress, above the prompt.</text>
   </g>
 
