@@ -7,7 +7,7 @@
       "name": "headway",
       "source": "./plugins/headway",
       "description": "Mod: band above the prompt with the project's progress from local tickets or a PLAN.md checklist.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "mod"
     }
   ]
