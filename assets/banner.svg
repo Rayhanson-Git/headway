@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="headway banner: the switchback mark and name beside a Claude Code prompt with the Progress band folded, then opened to the whole plan">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1A1630"/>
+      <stop offset="1" stop-color="#0E0C17"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Ten pills: six lime (done), four dim violet (to go). -->
+    <g id="bar">
+      <rect x="0" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="15" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="30" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="45" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="60" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="75" width="12" height="12" rx="6" fill="#C8F25A"/>
+      <rect x="90" width="12" height="12" rx="6" fill="#3A3554"/>
+      <rect x="105" width="12" height="12" rx="6" fill="#3A3554"/>
+      <rect x="120" width="12" height="12" rx="6" fill="#3A3554"/>
+      <rect x="135" width="12" height="12" rx="6" fill="#3A3554"/>
+    </g>
+  </defs>
+  <rect width="1280" height="440" rx="28" fill="url(#ground)"/>
+
+  <!-- Mark and name -->
+  <g transform="translate(76 96)">
+    <path d="M6 132 L42 104 L26 84 L74 60 L58 44 L112 26" fill="none" stroke="#EDEAF5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M58 44 L112 26" fill="none" stroke="#C8F25A" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="112" cy="26" r="12" fill="#C8F25A" filter="url(#glow)"/>
+    <text x="0" y="214" font-family="ui-sans-serif, -apple-system, 'SF Pro Display', 'Segoe UI', sans-serif" font-size="58" font-weight="700" fill="#EDEAF5">headway</text>
+    <text x="2" y="252" font-family="ui-sans-serif, -apple-system, 'SF Pro Text', 'Segoe UI', sans-serif" font-size="21" fill="#9C95B8">Your project's progress, above the prompt.</text>
+  </g>
+
+  <!-- Terminal panel -->
+  <g transform="translate(500 52)" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18">
+    <rect width="728" height="336" rx="16" fill="#0A0912" stroke="#2A2540" stroke-width="2"/>
+    <circle cx="26" cy="24" r="6" fill="#C8F25A"/>
+    <circle cx="46" cy="24" r="6" fill="#2A2540"/>
+    <circle cx="66" cy="24" r="6" fill="#2A2540"/>
+
+    <!-- The plan opens above the Progress line, which sits right on top of the prompt. -->
+    <text x="28" y="74" fill="#6E6890">PLAN.md</text>
+    <text x="52" y="102" fill="#9C95B8"><tspan fill="#C8F25A">✓</tspan> set up repo</text>
+    <text x="76" y="128" fill="#9C95B8"><tspan fill="#C8F25A">✓</tspan> add license</text>
+    <text x="76" y="154" fill="#EDEAF5"><tspan fill="#C8F25A">○</tspan> add login form</text>
+    <text x="52" y="180" fill="#EDEAF5"><tspan fill="#6E6890">○</tspan> deploy</text>
+    <text x="28" y="226" fill="#9C95B8">▼</text>
+    <text x="54" y="226" fill="#EDEAF5" font-weight="700">Progress</text>
+    <use href="#bar" x="160" y="214"/>
+    <text x="324" y="226" fill="#9C95B8">3/5 · 60% · next: <tspan fill="#EDEAF5">add login form</tspan></text>
+    <line x1="28" y1="252" x2="700" y2="252" stroke="#2A2540" stroke-width="1.5"/>
+    <text x="28" y="284" fill="#C8F25A">❯ <tspan fill="#6E6890">ship the sign-up flow</tspan></text>
+    <line x1="28" y1="304" x2="700" y2="304" stroke="#2A2540" stroke-width="1.5"/>
+  </g>
+</svg>

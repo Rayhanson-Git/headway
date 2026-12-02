@@ -1,0 +1,21 @@
+{
+  "name": "headway",
+  "version": "0.1.0",
+  "description": "A band above the prompt showing how far the current project has come, counted from its local tickets or its PLAN.md checklist.",
+  "author": {
+    "name": "Rayhanson-Git",
+    "url": "https://github.com/Rayhanson-Git"
+  },
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "planFile": {
+      "type": "string",
+      "title": "Plan file",
+      "description": "A checklist file inside the project to count, relative to the project folder. Empty: search .scratch tickets, then PLAN.md, ROADMAP.md, TODO.md, docs/PLAN.md.",
+      "default": ""
+    }
+  },
+  "homepage": "https://github.com/Rayhanson-Git/headway",
+  "repository": "https://github.com/Rayhanson-Git/headway",
+  "license": "MIT"
+}

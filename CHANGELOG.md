@@ -1,0 +1,14 @@
+# Changelog
+
+Each release's notes. A release raises `version` in `plugins/headway/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; installed copies pick it up through Claude Code's marketplace update.
+
+## 0.1.0
+
+- One line above the prompt: Progress, a bar, done out of total, the percentage and the next item.
+- Counts local tickets (`.scratch/<feature>/issues/NN-*.md`, done when `Status:` says resolved, closed or wontfix) or the first of `PLAN.md`, `ROADMAP.md`, `TODO.md` and `docs/PLAN.md`, nested checkboxes included.
+- ▲ opens the whole plan above the line, ▼ folds it. A long plan scrolls with the wheel or trackpad while the Progress line stays at the bottom, next to the prompt.
+- Plan sync: while a plan exists, a short note asks Claude to tick items as they are done and add new ones when you ask for changes.
+- The bar is ten lime pills on an ink chip, drawn as an SVG in the desktop app and as characters in the terminal.
+- Re-reads the plan every 3 seconds, so the band follows Claude's edits and yours without waiting for a turn to end.
+- `planFile` option to count one checklist file directly.
+- Works in the terminal and in the desktop app's Code tab. Reads only files inside the project folder; no network, process or model calls.

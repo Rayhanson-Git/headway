@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+#
+# headway: a Claude Code mod (a TypeScript hooks module) that draws the project's progress above the prompt.
+# Reviews are limited to breaking bugs and serious, realistically exploitable security problems.
+
+language: en-US
+
+reviews:
+  profile: chill
+  poem: false
+  auto_review:
+    enabled: true
+
+  # Not reviewed: images and other assets.
+  path_filters:
+    - "!assets/**"
+    - "!**/*.svg"
+    - "!**/*.png"
+
+  path_instructions:
+    - path: "plugins/headway/hooks/**"
+      instructions: >-
+        Claude Code mod API: every outside call goes through `$`. Flag only real bugs (wrong counts, a crash,
+        a read outside the project folder, a hook that would be skipped) and security problems. Skip style.

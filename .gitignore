@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+*.swp
+.claude/
+.claude-plugin/types/
+plugins/headway/.claude-plugin/types/
