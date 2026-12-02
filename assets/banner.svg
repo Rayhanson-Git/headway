@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="waymark banner: the switchback mark and name beside a Claude Code prompt with the Progress band folded, then opened to the whole plan">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="466" viewBox="0 0 1280 466" role="img" aria-label="waymark banner: the switchback mark and name beside a Claude Code prompt with the Progress band folded, then opened to the whole plan">
   <defs>
     <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1A1630"/>
@@ -22,10 +22,10 @@
       <rect x="135" width="12" height="12" rx="6" fill="#3A3554"/>
     </g>
   </defs>
-  <rect width="1280" height="440" rx="28" fill="url(#ground)"/>
+  <rect width="1280" height="466" rx="28" fill="url(#ground)"/>
 
   <!-- Mark and name -->
-  <g transform="translate(76 96)">
+  <g transform="translate(76 109)">
     <path d="M6 132 L42 104 L26 84 L74 60 L58 44 L112 26" fill="none" stroke="#EDEAF5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M58 44 L112 26" fill="none" stroke="#C8F25A" stroke-width="11" stroke-linecap="round"/>
     <circle cx="112" cy="26" r="12" fill="#C8F25A" filter="url(#glow)"/>
@@ -35,7 +35,7 @@
 
   <!-- Terminal panel -->
   <g transform="translate(500 52)" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18">
-    <rect width="728" height="336" rx="16" fill="#0A0912" stroke="#2A2540" stroke-width="2"/>
+    <rect width="728" height="362" rx="16" fill="#0A0912" stroke="#2A2540" stroke-width="2"/>
     <circle cx="26" cy="24" r="6" fill="#C8F25A"/>
     <circle cx="46" cy="24" r="6" fill="#2A2540"/>
     <circle cx="66" cy="24" r="6" fill="#2A2540"/>
@@ -44,14 +44,15 @@
     <text x="28" y="74" fill="#6E6890">PLAN.md</text>
     <text x="52" y="102" fill="#9C95B8"><tspan fill="#C8F25A">✓</tspan> set up repo</text>
     <text x="76" y="128" fill="#9C95B8"><tspan fill="#C8F25A">✓</tspan> add license</text>
-    <text x="76" y="154" fill="#EDEAF5"><tspan fill="#C8F25A">○</tspan> add login form</text>
-    <text x="52" y="180" fill="#EDEAF5"><tspan fill="#6E6890">○</tspan> deploy</text>
-    <text x="28" y="226" fill="#9C95B8">▼</text>
-    <text x="54" y="226" fill="#EDEAF5" font-weight="700">Progress</text>
-    <use href="#bar" x="160" y="214"/>
-    <text x="324" y="226" fill="#9C95B8">3/5 · 60% · next: <tspan fill="#EDEAF5">add login form</tspan></text>
-    <line x1="28" y1="252" x2="700" y2="252" stroke="#2A2540" stroke-width="1.5"/>
-    <text x="28" y="284" fill="#C8F25A">❯ <tspan fill="#6E6890">ship the sign-up flow</tspan></text>
-    <line x1="28" y1="304" x2="700" y2="304" stroke="#2A2540" stroke-width="1.5"/>
+    <text x="76" y="154" fill="#9C95B8"><tspan fill="#C8F25A">✓</tspan> add README</text>
+    <text x="76" y="180" fill="#EDEAF5"><tspan fill="#C8F25A">○</tspan> add login form</text>
+    <text x="52" y="206" fill="#EDEAF5"><tspan fill="#6E6890">○</tspan> deploy</text>
+    <text x="28" y="252" fill="#9C95B8">▼</text>
+    <text x="54" y="252" fill="#EDEAF5" font-weight="700">Progress</text>
+    <use href="#bar" x="160" y="240"/>
+    <text x="324" y="252" fill="#9C95B8">3/5 · 60% · next: <tspan fill="#EDEAF5">add login form</tspan></text>
+    <line x1="28" y1="278" x2="700" y2="278" stroke="#2A2540" stroke-width="1.5"/>
+    <text x="28" y="310" fill="#C8F25A">❯ <tspan fill="#6E6890">ship the sign-up flow</tspan></text>
+    <line x1="28" y1="330" x2="700" y2="330" stroke="#2A2540" stroke-width="1.5"/>
   </g>
 </svg>
