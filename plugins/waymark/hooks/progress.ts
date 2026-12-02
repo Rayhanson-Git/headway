@@ -134,7 +134,7 @@ export const barSvg = (filled: number): string => {
 }
 
 /**
- * The note headway adds to Claude's system prompt while a plan exists, so the plan stays current without
+ * The note waymark adds to Claude's system prompt while a plan exists, so the plan stays current without
  * anyone asking. Depends only on the source, so the prompt cache holds until the plan's source changes.
  */
 export const planNote = (source: string, isTickets: boolean): string =>

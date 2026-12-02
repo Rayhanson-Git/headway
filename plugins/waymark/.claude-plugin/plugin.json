@@ -1,6 +1,6 @@
 {
-  "name": "headway",
-  "version": "0.1.1",
+  "name": "waymark",
+  "version": "0.2.0",
   "description": "A band above the prompt showing how far the current project has come, counted from its local tickets or its PLAN.md checklist.",
   "author": {
     "name": "Rayhanson-Git",
@@ -15,7 +15,7 @@
       "default": ""
     }
   },
-  "homepage": "https://github.com/Rayhanson-Git/headway",
-  "repository": "https://github.com/Rayhanson-Git/headway",
+  "homepage": "https://github.com/Rayhanson-Git/waymark",
+  "repository": "https://github.com/Rayhanson-Git/waymark",
   "license": "MIT"
 }

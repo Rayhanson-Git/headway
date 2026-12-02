@@ -1,6 +1,11 @@
 # Changelog
 
-Each release's notes. A release raises `version` in `plugins/headway/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; installed copies pick it up through Claude Code's marketplace update.
+Each release's notes. A release raises `version` in `plugins/waymark/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; installed copies pick it up through Claude Code's marketplace update.
+
+## 0.2.0
+
+- Renamed from headway to **waymark**: the plugin, its marketplace, its folder (`plugins/waymark`) and the repository (`Rayhanson-Git/waymark`; the old address redirects). "headway" is already the name of a connector in Claude's plugin directory, and a plugin's name can't change once it is listed there.
+- To move an existing install: `claude plugin uninstall headway@headway`, `claude plugin marketplace remove headway`, then install waymark as the README says. Options are stored under the plugin's full name, so if you set `planFile`, set it again for `waymark@waymark` (the `/config` menu, or `pluginConfigs` in `~/.claude/settings.json`).
 
 ## 0.1.1
 

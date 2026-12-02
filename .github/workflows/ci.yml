@@ -24,4 +24,4 @@ jobs:
       - name: Validate the marketplace, manifest and hooks module
         run: claude plugin validate .
       - name: Run the mod's tests
-        run: claude plugin test plugins/headway
+        run: claude plugin test plugins/waymark

@@ -3,4 +3,4 @@
 *.swp
 .claude/
 .claude-plugin/types/
-plugins/headway/.claude-plugin/types/
+plugins/waymark/.claude-plugin/types/
