@@ -211,5 +211,5 @@ export const register: Register = (on, options) => {
     if (count <= visibleRows) return next(e) // the plan fits: leave the band's own scroll alone
     await update($, planTop, top => clampTop(clampTop(top, count, visibleRows) + e.by, count, visibleRows))
     return {}
-  })
+  }).catch(($, e, next) => next(e)) // if sliding the plan fails, let the band scroll as normal
 }

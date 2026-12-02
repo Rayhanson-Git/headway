@@ -2,6 +2,11 @@
 
 Each release's notes. A release raises `version` in `plugins/headway/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`; installed copies pick it up through Claude Code's marketplace update.
 
+## 0.1.1
+
+- Adds the headway icon (`plugins/headway/.claude-plugin/icon.png`, 1024 px), ready for the Claude plugin directory.
+- If headway's handling of the wheel ever fails, the band now scrolls as normal instead of not scrolling at all.
+
 ## 0.1.0
 
 - One line above the prompt: Progress, a bar, done out of total, the percentage and the next item.
