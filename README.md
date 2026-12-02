@@ -38,6 +38,8 @@ A long build with Claude runs through a plan: tickets in `.scratch`, or a checkl
 
 It runs in the terminal `claude` and in the Code tab of the Claude desktop app. Install it once and it shows up by itself in every project that has a plan to count.
 
+How waymark was designed and built is written up in the [waymark case study](https://rayhanson.tech/projects/waymark/).
+
 ## The band
 
 ```
@@ -50,6 +52,7 @@ Click ▲ and the whole plan opens above the line: each item ticked or open, nes
   PLAN.md
     ✓ set up repo
       ✓ add license
+      ✓ add README
       ○ add login form
     ○ deploy
 ▼ Progress  ●●●●●●○○○○  3/5 · 60% · next: add login form
